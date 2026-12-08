@@ -23,9 +23,9 @@ jobs:
         with:
           persist-credentials: false
 
-      - uses: astral-sh/setup-uv@1db35dd8eee11c5894872e0b383ae6c406cf738d # v10.4.0
+      - uses: astral-sh/setup-uv@2a39bcff78b189a5800d31cfcf0205c7a3e8381e # v10.4.1
         with:
-          version: 0.13.10
+          version: 0.13.11
           enable-cache: true
 
       # xdelta3: the xdelta make test is skipped without it
@@ -74,9 +74,9 @@ jobs:
           done < <(git ls-files -- '*.md' ':!:AGENTS.md' ':!:CLAUDE.md' ':!:.agents/**')
           exit "$missing"
 
-      - uses: astral-sh/setup-uv@1db35dd8eee11c5894872e0b383ae6c406cf738d # v10.4.0
+      - uses: astral-sh/setup-uv@2a39bcff78b189a5800d31cfcf0205c7a3e8381e # v10.4.1
         with:
-          version: 0.13.10
+          version: 0.13.11
           enable-cache: true
 
       - run: uv sync --locked --only-dev
@@ -92,9 +92,9 @@ jobs:
         with:
           persist-credentials: false
 
-      - uses: astral-sh/setup-uv@1db35dd8eee11c5894872e0b383ae6c406cf738d # v10.4.0
+      - uses: astral-sh/setup-uv@2a39bcff78b189a5800d31cfcf0205c7a3e8381e # v10.4.1
         with:
-          version: 0.13.10
+          version: 0.13.11
           enable-cache: true
 
       - run: uv sync --locked --only-dev
